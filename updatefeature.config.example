@@ -1,0 +1,19 @@
+# UpdateFeature – Projekt-Konfiguration
+# Als „updatefeature.config“ ins Hauptverzeichnis der App kopieren und anpassen.
+# Alle Pfade relativ zum Hauptverzeichnis der App.
+
+APP_NAME="MeineApp"                       # Name der .app und der DMG (MeineApp.app / MeineApp.dmg)
+GITHUB_REPO="owner/MeineApp"              # Repository mit den Releases (für Nutzer ohne GitHub-Konto: öffentlich!)
+
+INFO_PLIST="macos/Info.plist"             # enthält CFBundleShortVersionString, CFBundleVersion, LSMinimumSystemVersion
+SWIFT_SOURCES="macos/main.swift macos/UpdateManager.swift"
+WEB_DIR="app"                             # Web-Oberfläche (wird nach Contents/Resources/app kopiert)
+APP_ICON="macos/AppIcon.icns"             # optional – leer lassen, wenn es keins gibt
+
+INDEX_HTML="app/index.html"               # enthält <meta name="app-version" content="1.0.0"> (Versions-Fallback im Browser)
+CHANGELOG_JS="app/js/changelog.js"        # „Was ist neu?“ (siehe web/changelog.example.js)
+
+# Text im DMG-Fenster (Hintergrundbild)
+DMG_TITLE_DE="MeineApp installieren"
+DMG_HINT_DE="Ziehe MeineApp auf den Ordner „Applications“"
+DMG_HINT_EN="Drag MeineApp onto the “Applications” folder"
